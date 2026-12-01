@@ -1,6 +1,6 @@
 # Atlas — Company Research Assistant
 
-Northstar Systems uses Atlas to research uploaded company documents and tables.
+Atlas is used to research uploaded company documents and tables.
 The two-file Gradio application retains document retrieval, spreadsheet
 calculations, source evidence, FAISS/Chroma, BM25 and optional reranking.
 
@@ -52,20 +52,20 @@ if needed for your account.
 ## Behavior and limits
 
 The interface calls Python functions directly; no custom API service is created.
-Gradio still runs its internal web server. All events have `api_name=False` and
+Gradio runs its internal web server. All events have `api_name=False` and
 launch uses `show_api=False` with Gradio 5.50.0. DeepSeek calls require internet
 and account access. Relevant excerpts and table samples/results go to DeepSeek.
 Files/indexes are in RAM, lost on restart. Chat history is display-only.
 Tables support validated aggregations/filters, not arbitrary generated code,
 joins or forecasting. Scanned PDFs need OCR separately. 
 
-### Note: n8n Integration (Lesson 3)
+### Note: n8n Integration
 
-This repository also includes **`app_n8n.py`**, an extended version of Atlas that integrates with **n8n** to automate research report generation and email delivery.
+This repository includes **`app_n8n.py`**, an extended version of Atlas that supports integration with **n8n** for automated research report generation and email delivery.
 
-- **Lesson 1:** Use `app.py` to build and run the original Atlas Company Research Assistant.
-- **Lesson 3:** Use `app_n8n.py` to connect Atlas with an n8n workflow using webhooks.
+- **To use the Atlas Company Research Assistant, run `app.py`.** This is the primary application available in the repository.
+- **`app_n8n.py`** is an extended version designed to connect Atlas with an n8n workflow through webhooks.
+- The n8n workflow is **not included in this repository**. It is configured and run separately on a local system.
+- Both applications share the same `backend.py`.
 
-Both applications share the same `backend.py`.
-
-**Note:** `app_n8n.py` is not required for Lesson 1. Its additional functionality and code changes will be explained step by step in **Lesson 3**.
+**Note:** If you want to use the n8n integration, you must separately configure and run the n8n workflow on your local system.
