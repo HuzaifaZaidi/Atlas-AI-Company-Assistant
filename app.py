@@ -88,10 +88,10 @@ CSS = """
 #hero h1 {color:white; margin:0 0 10px;}
 #hero p {color:#dbeafe; margin:0;}
 """
-with gr.Blocks(title="Atlas by Northstar Systems", css=CSS,
+with gr.Blocks(title="Atlas by Huzaifa Zaidi", css=CSS,
                theme=gr.themes.Soft(primary_hue="blue")) as ui:
     gr.HTML('<div id="hero"><h1>Atlas — Company Research Assistant</h1>'
-            '<p>Northstar Systems’ research workspace for comparing company documents and financial tables with supporting evidence.</p></div>')
+            '<p>Research workspace for comparing company documents and financial tables with supporting evidence.</p></div>')
     key = gr.State("")
     ui.load(create_workspace, inputs=None, outputs=key, api_name=False)
     with gr.Row():
